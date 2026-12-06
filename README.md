@@ -81,7 +81,7 @@ We welcome everyone to participate!
 - **Have an idea?** Submit a Feature Request.
 - **Want to share feedback?** We'd love to hear from you.
 
-[**Report an Issue or Share Feedback →**](https://github.com/paishrikrishna98/PatchWork-Releases/issues/new/choose)
+[**Report an Issue or Share Feedback →**](https://github.com/paishrikrishna98/PatchWork-Release/issues)
 
 Your feedback helps make PatchWork better for everyone.
 
